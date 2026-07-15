@@ -2,7 +2,7 @@
 
 ## Computer Science Engineer
 
-Aspiring Cloud & DevOps Engineer
+**Aspiring Cloud & DevOps Engineer**
 
 I'm passionate about Cloud Computing, AWS, Linux, DevOps, and building practical projects while continuously improving my technical skills.
 

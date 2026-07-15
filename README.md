@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Tejas Deshmukh
 
-<!--
-**tejasdeshmukh07/tejasdeshmukh07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Computer Science Engineer
 
-Here are some ideas to get you started:
+Aspiring Cloud & DevOps Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Cloud Computing, AWS, Linux, DevOps, and building practical projects while continuously improving my technical skills.
+
+---
+
+## 🛠️ Technologies & Tools
+
+- AWS
+- Linux
+- Docker
+- Kubernetes
+- Git
+- GitHub
+- Datadog
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/tejas-deshmukh-358607291/
+- Email: tejasdeshmukh0750@gmail.com
